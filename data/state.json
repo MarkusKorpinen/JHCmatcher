@@ -3536,14 +3536,18 @@
    "home": "Järfälla HC svart",
    "away": "Sundbybergs IK grön",
    "date": "2027-01-16",
-   "start": null,
+   "start": "14:30",
    "time_from_row_above": false,
-   "time_placeholder": true,
+   "time_placeholder": false,
    "venue": "Tulehallen",
    "host": "Sundbybergs IK",
    "block": "22029-p2-g3",
    "block_kind": "sammandrag",
-   "block_times": [],
+   "block_times": [
+    "14:30",
+    "14:55",
+    "15:20"
+   ],
    "series": "U10P",
    "group": "U10P Grupp 2",
    "group_id": 22029,
@@ -3562,14 +3566,18 @@
    "home": "Järfälla HC svart",
    "away": "AIK vit",
    "date": "2027-01-16",
-   "start": null,
+   "start": "14:55",
    "time_from_row_above": false,
    "time_placeholder": false,
    "venue": "Tulehallen",
    "host": "Sundbybergs IK",
    "block": "22029-p2-g3",
    "block_kind": "sammandrag",
-   "block_times": [],
+   "block_times": [
+    "14:30",
+    "14:55",
+    "15:20"
+   ],
    "series": "U10P",
    "group": "U10P Grupp 2",
    "group_id": 22029,
@@ -3588,14 +3596,18 @@
    "home": "Järfälla HC svart",
    "away": "Vallentuna Hockey röd",
    "date": "2027-01-16",
-   "start": null,
+   "start": "15:20",
    "time_from_row_above": false,
    "time_placeholder": false,
    "venue": "Tulehallen",
    "host": "Sundbybergs IK",
    "block": "22029-p2-g3",
    "block_kind": "sammandrag",
-   "block_times": [],
+   "block_times": [
+    "14:30",
+    "14:55",
+    "15:20"
+   ],
    "series": "U10P",
    "group": "U10P Grupp 2",
    "group_id": 22029,
@@ -3616,7 +3628,7 @@
    "date": "2027-01-16",
    "start": null,
    "time_from_row_above": false,
-   "time_placeholder": false,
+   "time_placeholder": true,
    "venue": "Tibble Ishall",
    "host": "IFK Täby HC",
    "block": "22029-p2-g5",
@@ -4106,14 +4118,18 @@
    "home": "SDE HF gul",
    "away": "Järfälla HC svart",
    "date": "2027-02-20",
-   "start": null,
-   "time_from_row_above": false,
+   "start": "14:30",
+   "time_from_row_above": true,
    "time_placeholder": false,
    "venue": "Tulehallen",
    "host": "Sundbybergs IK",
    "block": "22029-p2-g20",
    "block_kind": "sammandrag",
-   "block_times": [],
+   "block_times": [
+    "14:30",
+    "15:00",
+    "15:30"
+   ],
    "series": "U10P",
    "group": "U10P Grupp 2",
    "group_id": 22029,
@@ -4132,14 +4148,18 @@
    "home": "Järfälla HC svart",
    "away": "Sundbybergs IK vit",
    "date": "2027-02-20",
-   "start": null,
-   "time_from_row_above": false,
+   "start": "15:00",
+   "time_from_row_above": true,
    "time_placeholder": false,
    "venue": "Tulehallen",
    "host": "Sundbybergs IK",
    "block": "22029-p2-g20",
    "block_kind": "sammandrag",
-   "block_times": [],
+   "block_times": [
+    "14:30",
+    "15:00",
+    "15:30"
+   ],
    "series": "U10P",
    "group": "U10P Grupp 2",
    "group_id": 22029,
@@ -4158,14 +4178,18 @@
    "home": "Väsby IK HK gul",
    "away": "Järfälla HC svart",
    "date": "2027-02-20",
-   "start": null,
+   "start": "15:30",
    "time_from_row_above": false,
    "time_placeholder": false,
    "venue": "Tulehallen",
    "host": "Sundbybergs IK",
    "block": "22029-p2-g20",
    "block_kind": "sammandrag",
-   "block_times": [],
+   "block_times": [
+    "14:30",
+    "15:00",
+    "15:30"
+   ],
    "series": "U10P",
    "group": "U10P Grupp 2",
    "group_id": 22029,
@@ -12598,6 +12622,144 @@
     "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22070",
     "block": "22070-p2-g14"
    }
+  },
+  {
+   "match_id": "s22029-p2-g3-jarfalla-hc-svart-sundbybergs-ik-gron",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "14:30",
+   "detected_at": "2026-12-14T21:16:33Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "14:30",
+    "venue": "Tulehallen",
+    "home": "Järfälla HC svart",
+    "away": "Sundbybergs IK grön",
+    "age": "U10",
+    "teams": [
+     "U10:Järfälla HC svart"
+    ],
+    "series": "U10P",
+    "group": "U10P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
+    "block": "22029-p2-g3"
+   }
+  },
+  {
+   "match_id": "s22029-p2-g3-aik-vit-jarfalla-hc-svart",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "14:55",
+   "detected_at": "2026-12-14T21:16:33Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "14:55",
+    "venue": "Tulehallen",
+    "home": "Järfälla HC svart",
+    "away": "AIK vit",
+    "age": "U10",
+    "teams": [
+     "U10:Järfälla HC svart"
+    ],
+    "series": "U10P",
+    "group": "U10P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
+    "block": "22029-p2-g3"
+   }
+  },
+  {
+   "match_id": "s22029-p2-g3-jarfalla-hc-svart-vallentuna-hockey-rod",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "15:20",
+   "detected_at": "2026-12-14T21:16:33Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "15:20",
+    "venue": "Tulehallen",
+    "home": "Järfälla HC svart",
+    "away": "Vallentuna Hockey röd",
+    "age": "U10",
+    "teams": [
+     "U10:Järfälla HC svart"
+    ],
+    "series": "U10P",
+    "group": "U10P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
+    "block": "22029-p2-g3"
+   }
+  },
+  {
+   "match_id": "s22029-p2-g20-jarfalla-hc-svart-sde-hf-gul",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "14:30",
+   "detected_at": "2026-12-14T21:16:33Z",
+   "match": {
+    "date": "2027-02-20",
+    "start": "14:30",
+    "venue": "Tulehallen",
+    "home": "SDE HF gul",
+    "away": "Järfälla HC svart",
+    "age": "U10",
+    "teams": [
+     "U10:Järfälla HC svart"
+    ],
+    "series": "U10P",
+    "group": "U10P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
+    "block": "22029-p2-g20"
+   }
+  },
+  {
+   "match_id": "s22029-p2-g20-jarfalla-hc-svart-sundbybergs-ik-vit",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "15:00",
+   "detected_at": "2026-12-14T21:16:33Z",
+   "match": {
+    "date": "2027-02-20",
+    "start": "15:00",
+    "venue": "Tulehallen",
+    "home": "Järfälla HC svart",
+    "away": "Sundbybergs IK vit",
+    "age": "U10",
+    "teams": [
+     "U10:Järfälla HC svart"
+    ],
+    "series": "U10P",
+    "group": "U10P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
+    "block": "22029-p2-g20"
+   }
+  },
+  {
+   "match_id": "s22029-p2-g20-jarfalla-hc-svart-vasby-ik-hk-gul",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "15:30",
+   "detected_at": "2026-12-14T21:16:33Z",
+   "match": {
+    "date": "2027-02-20",
+    "start": "15:30",
+    "venue": "Tulehallen",
+    "home": "Väsby IK HK gul",
+    "away": "Järfälla HC svart",
+    "age": "U10",
+    "teams": [
+     "U10:Järfälla HC svart"
+    ],
+    "series": "U10P",
+    "group": "U10P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
+    "block": "22029-p2-g20"
+   }
   }
  ],
  "missing": {
@@ -12739,7 +12901,7 @@
     "U10:Järfälla HC röd",
     "U10:Järfälla HC vit"
    ],
-   "checked_at": "2026-12-14T05:21:41Z"
+   "checked_at": "2026-12-14T21:16:33Z"
   },
   {
    "id": 22030,
@@ -12753,7 +12915,7 @@
    "source_last_update": "2026-12-13 19:01",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-14T05:21:41Z"
+   "checked_at": "2026-12-14T21:16:33Z"
   },
   {
    "id": 22031,
@@ -12767,7 +12929,7 @@
    "source_last_update": "2026-12-13 15:01",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-14T05:21:41Z"
+   "checked_at": "2026-12-14T21:16:33Z"
   },
   {
    "id": 22032,
@@ -12781,7 +12943,7 @@
    "source_last_update": "2026-12-13 14:03",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-14T05:21:41Z"
+   "checked_at": "2026-12-14T21:16:33Z"
   },
   {
    "id": 22029,
@@ -12792,13 +12954,13 @@
    "found_via": "https://stats.swehockey.se/District/Stockholm/JarfallaHC/ScheduleAndResults/Schedule/21041",
    "ok": true,
    "error": null,
-   "source_last_update": "2026-12-13 17:00",
+   "source_last_update": "2026-12-14 18:54",
    "matches": 60,
    "teams": [
     "U10:Järfälla HC gul",
     "U10:Järfälla HC svart"
    ],
-   "checked_at": "2026-12-14T05:21:41Z"
+   "checked_at": "2026-12-14T21:16:33Z"
   },
   {
    "id": 21957,
@@ -12814,7 +12976,7 @@
    "teams": [
     "U10F:Järfälla HC"
    ],
-   "checked_at": "2026-12-14T05:21:41Z"
+   "checked_at": "2026-12-14T21:16:33Z"
   },
   {
    "id": 22070,
@@ -12832,7 +12994,7 @@
     "U9:Järfälla HC röd",
     "U9:Järfälla HC vit"
    ],
-   "checked_at": "2026-12-14T05:21:41Z"
+   "checked_at": "2026-12-14T21:16:33Z"
   },
   {
    "id": 22071,
@@ -12849,7 +13011,7 @@
     "U9:Järfälla HC gul",
     "U9:Järfälla HC svart"
    ],
-   "checked_at": "2026-12-14T05:21:41Z"
+   "checked_at": "2026-12-14T21:16:33Z"
   },
   {
    "id": 22072,
@@ -12863,7 +13025,7 @@
    "source_last_update": "2026-12-13 18:00",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-14T05:21:41Z"
+   "checked_at": "2026-12-14T21:16:33Z"
   },
   {
    "id": 22073,
@@ -12877,7 +13039,7 @@
    "source_last_update": "2026-12-12 15:00",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-14T05:21:41Z"
+   "checked_at": "2026-12-14T21:16:33Z"
   },
   {
    "id": 22074,
@@ -12891,7 +13053,7 @@
    "source_last_update": "2026-12-13 16:03",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-14T05:21:41Z"
+   "checked_at": "2026-12-14T21:16:33Z"
   },
   {
    "id": 22042,
@@ -12908,7 +13070,7 @@
     "U10:Järfälla HC 2@Bålsta Cupen U10",
     "U10:Järfälla HC@Bålsta Cupen U10"
    ],
-   "checked_at": "2026-12-14T05:21:41Z"
+   "checked_at": "2026-12-14T21:16:33Z"
   }
  ],
  "other_sources": [
@@ -13040,13 +13202,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-14T05:15:33Z",
-   "ok": true,
-   "changes": 0,
-   "requests": 14,
-   "warnings": []
-  },
   {
    "at": "2026-11-14T15:24:34Z",
    "ok": true,
@@ -13459,10 +13614,17 @@
    "changes": 0,
    "requests": 14,
    "warnings": []
+  },
+  {
+   "at": "2026-12-14T21:16:33Z",
+   "ok": true,
+   "changes": 6,
+   "requests": 14,
+   "warnings": []
   }
  ],
- "last_success": "2026-12-14T05:21:41Z",
+ "last_success": "2026-12-14T21:16:33Z",
  "baseline_created": "2026-11-03T12:09:58Z",
- "last_attempt": "2026-12-14T05:21:41Z",
+ "last_attempt": "2026-12-14T21:16:33Z",
  "last_attempt_ok": true
 }
