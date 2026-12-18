@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-17T19:25:28Z",
+ "generated_at": "2026-12-18T10:40:43Z",
  "season": "2026-27",
  "club": "Järfälla HC",
- "last_success": "2026-12-17T19:25:28Z",
+ "last_success": "2026-12-18T10:40:43Z",
  "baseline_created": "2026-11-03T12:09:58Z",
- "last_attempt": "2026-12-17T19:25:28Z",
+ "last_attempt": "2026-12-18T10:40:43Z",
  "last_attempt_ok": true,
  "fetch_failed_completely": false,
  "warnings": [],
@@ -142,14 +142,14 @@
    "found_via": "https://stats.swehockey.se/District/Stockholm/JarfallaHC/ScheduleAndResults/Schedule/21041",
    "ok": true,
    "error": null,
-   "source_last_update": "2026-12-13 15:01",
+   "source_last_update": "2026-12-18 08:57",
    "matches": 90,
    "teams": [
     "U10:Järfälla HC blå",
     "U10:Järfälla HC röd",
     "U10:Järfälla HC vit"
    ],
-   "checked_at": "2026-12-17T19:25:28Z"
+   "checked_at": "2026-12-18T10:40:43Z"
   },
   {
    "id": 22030,
@@ -163,7 +163,7 @@
    "source_last_update": "2026-12-13 19:01",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-17T19:25:28Z"
+   "checked_at": "2026-12-18T10:40:43Z"
   },
   {
    "id": 22031,
@@ -174,10 +174,10 @@
    "found_via": "https://stats.swehockey.se/District/Stockholm/JarfallaHC/ScheduleAndResults/Schedule/21041",
    "ok": true,
    "error": null,
-   "source_last_update": "2026-12-13 15:01",
+   "source_last_update": "2026-12-18 06:57",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-17T19:25:28Z"
+   "checked_at": "2026-12-18T10:40:43Z"
   },
   {
    "id": 22032,
@@ -188,10 +188,10 @@
    "found_via": "https://stats.swehockey.se/District/Stockholm/JarfallaHC/ScheduleAndResults/Schedule/21041",
    "ok": true,
    "error": null,
-   "source_last_update": "2026-12-17 20:06",
+   "source_last_update": "2026-12-18 07:00",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-17T19:25:28Z"
+   "checked_at": "2026-12-18T10:40:43Z"
   },
   {
    "id": 22029,
@@ -202,13 +202,13 @@
    "found_via": "https://stats.swehockey.se/District/Stockholm/JarfallaHC/ScheduleAndResults/Schedule/21041",
    "ok": true,
    "error": null,
-   "source_last_update": "2026-12-14 18:54",
+   "source_last_update": "2026-12-18 09:06",
    "matches": 60,
    "teams": [
     "U10:Järfälla HC gul",
     "U10:Järfälla HC svart"
    ],
-   "checked_at": "2026-12-17T19:25:28Z"
+   "checked_at": "2026-12-18T10:40:43Z"
   },
   {
    "id": 21957,
@@ -224,7 +224,7 @@
    "teams": [
     "U10F:Järfälla HC"
    ],
-   "checked_at": "2026-12-17T19:25:28Z"
+   "checked_at": "2026-12-18T10:40:43Z"
   },
   {
    "id": 22070,
@@ -242,7 +242,7 @@
     "U9:Järfälla HC röd",
     "U9:Järfälla HC vit"
    ],
-   "checked_at": "2026-12-17T19:25:28Z"
+   "checked_at": "2026-12-18T10:40:43Z"
   },
   {
    "id": 22071,
@@ -253,13 +253,13 @@
    "found_via": "https://stats.swehockey.se/District/Stockholm/JarfallaHC/ScheduleAndResults/Schedule/21041",
    "ok": true,
    "error": null,
-   "source_last_update": "2026-12-13 19:01",
+   "source_last_update": "2026-12-18 09:02",
    "matches": 60,
    "teams": [
     "U9:Järfälla HC gul",
     "U9:Järfälla HC svart"
    ],
-   "checked_at": "2026-12-17T19:25:28Z"
+   "checked_at": "2026-12-18T10:40:43Z"
   },
   {
    "id": 22072,
@@ -273,7 +273,7 @@
    "source_last_update": "2026-12-13 18:00",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-17T19:25:28Z"
+   "checked_at": "2026-12-18T10:40:43Z"
   },
   {
    "id": 22073,
@@ -287,7 +287,7 @@
    "source_last_update": "2026-12-12 15:00",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-17T19:25:28Z"
+   "checked_at": "2026-12-18T10:40:43Z"
   },
   {
    "id": 22074,
@@ -298,10 +298,10 @@
    "found_via": "https://stats.swehockey.se/District/Stockholm/JarfallaHC/ScheduleAndResults/Schedule/21041",
    "ok": true,
    "error": null,
-   "source_last_update": "2026-12-17 19:48",
+   "source_last_update": "2026-12-17 20:28",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-17T19:25:28Z"
+   "checked_at": "2026-12-18T10:40:43Z"
   },
   {
    "id": 22042,
@@ -318,7 +318,7 @@
     "U10:Järfälla HC 2@Bålsta Cupen U10",
     "U10:Järfälla HC@Bålsta Cupen U10"
    ],
-   "checked_at": "2026-12-17T19:25:28Z"
+   "checked_at": "2026-12-18T10:40:43Z"
   }
  ],
  "other_sources": [
@@ -5824,6 +5824,96 @@
    "first_seen": "2026-11-03T12:09:58Z"
   },
   {
+   "id": "s22028-p2-g4-jarfalla-hc-vit-spanga-is-ik-vit",
+   "age": "U10",
+   "girls": false,
+   "teams": [
+    "U10:Järfälla HC vit"
+   ],
+   "home": "Järfälla HC vit",
+   "away": "Spånga IS IK vit",
+   "date": "2027-01-16",
+   "start": "13:30",
+   "time_from_row_above": false,
+   "time_placeholder": false,
+   "venue": "Kallhälls Ishall",
+   "host": "Järfälla HC",
+   "block": "22028-p2-g4",
+   "block_kind": "sammandrag",
+   "block_times": [
+    "13:30",
+    "14:00",
+    "14:30"
+   ],
+   "series": "U10P",
+   "group": "U10P Grupp 1",
+   "group_id": 22028,
+   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22028",
+   "status": "planerad",
+   "row_seq": 169,
+   "first_seen": "2026-11-03T12:09:58Z"
+  },
+  {
+   "id": "s22028-p2-g4-jarfalla-hc-vit-sollentuna-hc-vit",
+   "age": "U10",
+   "girls": false,
+   "teams": [
+    "U10:Järfälla HC vit"
+   ],
+   "home": "Järfälla HC vit",
+   "away": "Sollentuna HC vit",
+   "date": "2027-01-16",
+   "start": "14:00",
+   "time_from_row_above": false,
+   "time_placeholder": false,
+   "venue": "Kallhälls Ishall",
+   "host": "Järfälla HC",
+   "block": "22028-p2-g4",
+   "block_kind": "sammandrag",
+   "block_times": [
+    "13:30",
+    "14:00",
+    "14:30"
+   ],
+   "series": "U10P",
+   "group": "U10P Grupp 1",
+   "group_id": 22028,
+   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22028",
+   "status": "planerad",
+   "row_seq": 171,
+   "first_seen": "2026-11-03T12:09:58Z"
+  },
+  {
+   "id": "s22028-p2-g4-ik-gota-vit-jarfalla-hc-vit",
+   "age": "U10",
+   "girls": false,
+   "teams": [
+    "U10:Järfälla HC vit"
+   ],
+   "home": "Järfälla HC vit",
+   "away": "IK Göta vit",
+   "date": "2027-01-16",
+   "start": "14:30",
+   "time_from_row_above": false,
+   "time_placeholder": false,
+   "venue": "Kallhälls Ishall",
+   "host": "Järfälla HC",
+   "block": "22028-p2-g4",
+   "block_kind": "sammandrag",
+   "block_times": [
+    "13:30",
+    "14:00",
+    "14:30"
+   ],
+   "series": "U10P",
+   "group": "U10P Grupp 1",
+   "group_id": 22028,
+   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22028",
+   "status": "planerad",
+   "row_seq": 173,
+   "first_seen": "2026-11-03T12:09:58Z"
+  },
+  {
    "id": "s22029-p2-g3-jarfalla-hc-svart-sundbybergs-ik-gron",
    "age": "U10",
    "girls": false,
@@ -5884,6 +5974,66 @@
    "first_seen": "2026-11-03T12:09:58Z"
   },
   {
+   "id": "s22071-p2-g1-jarfalla-hc-svart-lidingo-vikings-hc-rod",
+   "age": "U9",
+   "girls": false,
+   "teams": [
+    "U9:Järfälla HC svart"
+   ],
+   "home": "Lidingö Vikings HC röd",
+   "away": "Järfälla HC svart",
+   "date": "2027-01-16",
+   "start": "15:15",
+   "time_from_row_above": true,
+   "time_placeholder": false,
+   "venue": "Kallhälls Ishall",
+   "host": "Järfälla HC",
+   "block": "22071-p2-g1",
+   "block_kind": "sammandrag",
+   "block_times": [
+    "15:15",
+    "15:45",
+    "16:15"
+   ],
+   "series": "U9P",
+   "group": "U9P Grupp 2",
+   "group_id": 22071,
+   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+   "status": "planerad",
+   "row_seq": 152,
+   "first_seen": "2026-11-03T12:09:58Z"
+  },
+  {
+   "id": "s22071-p2-g2-jarfalla-hc-gul-vasby-ik-hk-rod",
+   "age": "U9",
+   "girls": false,
+   "teams": [
+    "U9:Järfälla HC gul"
+   ],
+   "home": "Väsby IK HK röd",
+   "away": "Järfälla HC gul",
+   "date": "2027-01-16",
+   "start": "15:15",
+   "time_from_row_above": true,
+   "time_placeholder": false,
+   "venue": "Kallhälls Ishall",
+   "host": null,
+   "block": "22071-p2-g2",
+   "block_kind": "sammandrag",
+   "block_times": [
+    "15:15",
+    "15:45",
+    "16:15"
+   ],
+   "series": "U9P",
+   "group": "U9P Grupp 2",
+   "group_id": 22071,
+   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+   "status": "planerad",
+   "row_seq": 158,
+   "first_seen": "2026-11-03T12:09:58Z"
+  },
+  {
    "id": "s22029-p2-g3-jarfalla-hc-svart-vallentuna-hockey-rod",
    "age": "U10",
    "girls": false,
@@ -5914,6 +6064,66 @@
    "first_seen": "2026-11-03T12:09:58Z"
   },
   {
+   "id": "s22071-p2-g1-aik-gul-jarfalla-hc-svart",
+   "age": "U9",
+   "girls": false,
+   "teams": [
+    "U9:Järfälla HC svart"
+   ],
+   "home": "Järfälla HC svart",
+   "away": "AIK gul",
+   "date": "2027-01-16",
+   "start": "15:45",
+   "time_from_row_above": true,
+   "time_placeholder": false,
+   "venue": "Kallhälls Ishall",
+   "host": "Järfälla HC",
+   "block": "22071-p2-g1",
+   "block_kind": "sammandrag",
+   "block_times": [
+    "15:15",
+    "15:45",
+    "16:15"
+   ],
+   "series": "U9P",
+   "group": "U9P Grupp 2",
+   "group_id": 22071,
+   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+   "status": "planerad",
+   "row_seq": 154,
+   "first_seen": "2026-11-03T12:09:58Z"
+  },
+  {
+   "id": "s22071-p2-g2-ifk-osteraker-hockey-gul-jarfalla-hc-gul",
+   "age": "U9",
+   "girls": false,
+   "teams": [
+    "U9:Järfälla HC gul"
+   ],
+   "home": "Järfälla HC gul",
+   "away": "IFK Österåker Hockey gul",
+   "date": "2027-01-16",
+   "start": "15:45",
+   "time_from_row_above": true,
+   "time_placeholder": false,
+   "venue": "Kallhälls Ishall",
+   "host": null,
+   "block": "22071-p2-g2",
+   "block_kind": "sammandrag",
+   "block_times": [
+    "15:15",
+    "15:45",
+    "16:15"
+   ],
+   "series": "U9P",
+   "group": "U9P Grupp 2",
+   "group_id": 22071,
+   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+   "status": "planerad",
+   "row_seq": 160,
+   "first_seen": "2026-11-03T12:09:58Z"
+  },
+  {
    "id": "s22028-p2-g2-jarfalla-hc-rod-sollentuna-hc-bla",
    "age": "U10",
    "girls": false,
@@ -5941,6 +6151,66 @@
    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22028",
    "status": "planerad",
    "row_seq": 158,
+   "first_seen": "2026-11-03T12:09:58Z"
+  },
+  {
+   "id": "s22071-p2-g1-ik-gota-rod-jarfalla-hc-svart",
+   "age": "U9",
+   "girls": false,
+   "teams": [
+    "U9:Järfälla HC svart"
+   ],
+   "home": "IK Göta röd",
+   "away": "Järfälla HC svart",
+   "date": "2027-01-16",
+   "start": "16:15",
+   "time_from_row_above": false,
+   "time_placeholder": false,
+   "venue": "Kallhälls Ishall",
+   "host": "Järfälla HC",
+   "block": "22071-p2-g1",
+   "block_kind": "sammandrag",
+   "block_times": [
+    "15:15",
+    "15:45",
+    "16:15"
+   ],
+   "series": "U9P",
+   "group": "U9P Grupp 2",
+   "group_id": 22071,
+   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+   "status": "planerad",
+   "row_seq": 155,
+   "first_seen": "2026-11-03T12:09:58Z"
+  },
+  {
+   "id": "s22071-p2-g2-ik-gota-vit-jarfalla-hc-gul",
+   "age": "U9",
+   "girls": false,
+   "teams": [
+    "U9:Järfälla HC gul"
+   ],
+   "home": "IK Göta vit",
+   "away": "Järfälla HC gul",
+   "date": "2027-01-16",
+   "start": "16:15",
+   "time_from_row_above": false,
+   "time_placeholder": false,
+   "venue": "Kallhälls Ishall",
+   "host": null,
+   "block": "22071-p2-g2",
+   "block_kind": "sammandrag",
+   "block_times": [
+    "15:15",
+    "15:45",
+    "16:15"
+   ],
+   "series": "U9P",
+   "group": "U9P Grupp 2",
+   "group_id": 22071,
+   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+   "status": "planerad",
+   "row_seq": 161,
    "first_seen": "2026-11-03T12:09:58Z"
   },
   {
@@ -6001,84 +6271,6 @@
    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22028",
    "status": "planerad",
    "row_seq": 162,
-   "first_seen": "2026-11-03T12:09:58Z"
-  },
-  {
-   "id": "s22028-p2-g4-jarfalla-hc-vit-spanga-is-ik-vit",
-   "age": "U10",
-   "girls": false,
-   "teams": [
-    "U10:Järfälla HC vit"
-   ],
-   "home": "Järfälla HC vit",
-   "away": "Spånga IS IK vit",
-   "date": "2027-01-16",
-   "start": null,
-   "time_from_row_above": false,
-   "time_placeholder": true,
-   "venue": "Kallhälls Ishall",
-   "host": "Järfälla HC",
-   "block": "22028-p2-g4",
-   "block_kind": "sammandrag",
-   "block_times": [],
-   "series": "U10P",
-   "group": "U10P Grupp 1",
-   "group_id": 22028,
-   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22028",
-   "status": "planerad",
-   "row_seq": 169,
-   "first_seen": "2026-11-03T12:09:58Z"
-  },
-  {
-   "id": "s22028-p2-g4-jarfalla-hc-vit-sollentuna-hc-vit",
-   "age": "U10",
-   "girls": false,
-   "teams": [
-    "U10:Järfälla HC vit"
-   ],
-   "home": "Järfälla HC vit",
-   "away": "Sollentuna HC vit",
-   "date": "2027-01-16",
-   "start": null,
-   "time_from_row_above": false,
-   "time_placeholder": false,
-   "venue": "Kallhälls Ishall",
-   "host": "Järfälla HC",
-   "block": "22028-p2-g4",
-   "block_kind": "sammandrag",
-   "block_times": [],
-   "series": "U10P",
-   "group": "U10P Grupp 1",
-   "group_id": 22028,
-   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22028",
-   "status": "planerad",
-   "row_seq": 171,
-   "first_seen": "2026-11-03T12:09:58Z"
-  },
-  {
-   "id": "s22028-p2-g4-ik-gota-vit-jarfalla-hc-vit",
-   "age": "U10",
-   "girls": false,
-   "teams": [
-    "U10:Järfälla HC vit"
-   ],
-   "home": "Järfälla HC vit",
-   "away": "IK Göta vit",
-   "date": "2027-01-16",
-   "start": null,
-   "time_from_row_above": false,
-   "time_placeholder": false,
-   "venue": "Kallhälls Ishall",
-   "host": "Järfälla HC",
-   "block": "22028-p2-g4",
-   "block_kind": "sammandrag",
-   "block_times": [],
-   "series": "U10P",
-   "group": "U10P Grupp 1",
-   "group_id": 22028,
-   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22028",
-   "status": "planerad",
-   "row_seq": 173,
    "first_seen": "2026-11-03T12:09:58Z"
   },
   {
@@ -6313,162 +6505,6 @@
    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22070",
    "status": "planerad",
    "row_seq": 167,
-   "first_seen": "2026-11-03T12:09:58Z"
-  },
-  {
-   "id": "s22071-p2-g1-jarfalla-hc-svart-lidingo-vikings-hc-rod",
-   "age": "U9",
-   "girls": false,
-   "teams": [
-    "U9:Järfälla HC svart"
-   ],
-   "home": "Lidingö Vikings HC röd",
-   "away": "Järfälla HC svart",
-   "date": "2027-01-16",
-   "start": null,
-   "time_from_row_above": false,
-   "time_placeholder": false,
-   "venue": "Järfälla Ishall",
-   "host": "Järfälla HC",
-   "block": "22071-p2-g1",
-   "block_kind": "sammandrag",
-   "block_times": [],
-   "series": "U9P",
-   "group": "U9P Grupp 2",
-   "group_id": 22071,
-   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
-   "status": "planerad",
-   "row_seq": 152,
-   "first_seen": "2026-11-03T12:09:58Z"
-  },
-  {
-   "id": "s22071-p2-g1-aik-gul-jarfalla-hc-svart",
-   "age": "U9",
-   "girls": false,
-   "teams": [
-    "U9:Järfälla HC svart"
-   ],
-   "home": "Järfälla HC svart",
-   "away": "AIK gul",
-   "date": "2027-01-16",
-   "start": null,
-   "time_from_row_above": false,
-   "time_placeholder": false,
-   "venue": "Järfälla Ishall",
-   "host": "Järfälla HC",
-   "block": "22071-p2-g1",
-   "block_kind": "sammandrag",
-   "block_times": [],
-   "series": "U9P",
-   "group": "U9P Grupp 2",
-   "group_id": 22071,
-   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
-   "status": "planerad",
-   "row_seq": 154,
-   "first_seen": "2026-11-03T12:09:58Z"
-  },
-  {
-   "id": "s22071-p2-g1-ik-gota-rod-jarfalla-hc-svart",
-   "age": "U9",
-   "girls": false,
-   "teams": [
-    "U9:Järfälla HC svart"
-   ],
-   "home": "IK Göta röd",
-   "away": "Järfälla HC svart",
-   "date": "2027-01-16",
-   "start": null,
-   "time_from_row_above": false,
-   "time_placeholder": false,
-   "venue": "Järfälla Ishall",
-   "host": "Järfälla HC",
-   "block": "22071-p2-g1",
-   "block_kind": "sammandrag",
-   "block_times": [],
-   "series": "U9P",
-   "group": "U9P Grupp 2",
-   "group_id": 22071,
-   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
-   "status": "planerad",
-   "row_seq": 155,
-   "first_seen": "2026-11-03T12:09:58Z"
-  },
-  {
-   "id": "s22071-p2-g2-jarfalla-hc-gul-vasby-ik-hk-rod",
-   "age": "U9",
-   "girls": false,
-   "teams": [
-    "U9:Järfälla HC gul"
-   ],
-   "home": "Väsby IK HK röd",
-   "away": "Järfälla HC gul",
-   "date": "2027-01-16",
-   "start": null,
-   "time_from_row_above": false,
-   "time_placeholder": false,
-   "venue": "Järfälla Ishall",
-   "host": null,
-   "block": "22071-p2-g2",
-   "block_kind": "sammandrag",
-   "block_times": [],
-   "series": "U9P",
-   "group": "U9P Grupp 2",
-   "group_id": 22071,
-   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
-   "status": "planerad",
-   "row_seq": 158,
-   "first_seen": "2026-11-03T12:09:58Z"
-  },
-  {
-   "id": "s22071-p2-g2-ifk-osteraker-hockey-gul-jarfalla-hc-gul",
-   "age": "U9",
-   "girls": false,
-   "teams": [
-    "U9:Järfälla HC gul"
-   ],
-   "home": "Järfälla HC gul",
-   "away": "IFK Österåker Hockey gul",
-   "date": "2027-01-16",
-   "start": null,
-   "time_from_row_above": false,
-   "time_placeholder": false,
-   "venue": "Järfälla Ishall",
-   "host": null,
-   "block": "22071-p2-g2",
-   "block_kind": "sammandrag",
-   "block_times": [],
-   "series": "U9P",
-   "group": "U9P Grupp 2",
-   "group_id": 22071,
-   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
-   "status": "planerad",
-   "row_seq": 160,
-   "first_seen": "2026-11-03T12:09:58Z"
-  },
-  {
-   "id": "s22071-p2-g2-ik-gota-vit-jarfalla-hc-gul",
-   "age": "U9",
-   "girls": false,
-   "teams": [
-    "U9:Järfälla HC gul"
-   ],
-   "home": "IK Göta vit",
-   "away": "Järfälla HC gul",
-   "date": "2027-01-16",
-   "start": null,
-   "time_from_row_above": false,
-   "time_placeholder": false,
-   "venue": "Järfälla Ishall",
-   "host": null,
-   "block": "22071-p2-g2",
-   "block_kind": "sammandrag",
-   "block_times": [],
-   "series": "U9P",
-   "group": "U9P Grupp 2",
-   "group_id": 22071,
-   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
-   "status": "planerad",
-   "row_seq": 161,
    "first_seen": "2026-11-03T12:09:58Z"
   },
   {
@@ -6768,7 +6804,7 @@
    "group_id": 22029,
    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
    "status": "planerad",
-   "row_seq": 206,
+   "row_seq": 200,
    "first_seen": "2026-11-03T12:09:58Z"
   },
   {
@@ -6798,7 +6834,7 @@
    "group_id": 22029,
    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
    "status": "planerad",
-   "row_seq": 208,
+   "row_seq": 202,
    "first_seen": "2026-11-03T12:09:58Z"
   },
   {
@@ -6828,7 +6864,7 @@
    "group_id": 22029,
    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
    "status": "planerad",
-   "row_seq": 209,
+   "row_seq": 203,
    "first_seen": "2026-11-03T12:09:58Z"
   },
   {
@@ -7078,84 +7114,6 @@
    "first_seen": "2026-11-03T12:09:58Z"
   },
   {
-   "id": "s22029-p2-g6-ifk-taby-hc-bla-jarfalla-hc-svart",
-   "age": "U10",
-   "girls": false,
-   "teams": [
-    "U10:Järfälla HC svart"
-   ],
-   "home": "IFK Täby HC blå",
-   "away": "Järfälla HC svart",
-   "date": "2027-01-23",
-   "start": null,
-   "time_from_row_above": false,
-   "time_placeholder": false,
-   "venue": "Kallhälls Ishall",
-   "host": "Järfälla HC",
-   "block": "22029-p2-g6",
-   "block_kind": "sammandrag",
-   "block_times": [],
-   "series": "U10P",
-   "group": "U10P Grupp 2",
-   "group_id": 22029,
-   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
-   "status": "planerad",
-   "row_seq": 182,
-   "first_seen": "2026-11-03T12:09:58Z"
-  },
-  {
-   "id": "s22029-p2-g6-jarfalla-hc-svart-sundbybergs-ik-vit",
-   "age": "U10",
-   "girls": false,
-   "teams": [
-    "U10:Järfälla HC svart"
-   ],
-   "home": "Järfälla HC svart",
-   "away": "Sundbybergs IK vit",
-   "date": "2027-01-23",
-   "start": null,
-   "time_from_row_above": false,
-   "time_placeholder": false,
-   "venue": "Kallhälls Ishall",
-   "host": "Järfälla HC",
-   "block": "22029-p2-g6",
-   "block_kind": "sammandrag",
-   "block_times": [],
-   "series": "U10P",
-   "group": "U10P Grupp 2",
-   "group_id": 22029,
-   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
-   "status": "planerad",
-   "row_seq": 184,
-   "first_seen": "2026-11-03T12:09:58Z"
-  },
-  {
-   "id": "s22029-p2-g6-jarfalla-hc-svart-vasby-ik-hk-gul",
-   "age": "U10",
-   "girls": false,
-   "teams": [
-    "U10:Järfälla HC svart"
-   ],
-   "home": "Väsby IK HK gul",
-   "away": "Järfälla HC svart",
-   "date": "2027-01-23",
-   "start": null,
-   "time_from_row_above": false,
-   "time_placeholder": false,
-   "venue": "Kallhälls Ishall",
-   "host": "Järfälla HC",
-   "block": "22029-p2-g6",
-   "block_kind": "sammandrag",
-   "block_times": [],
-   "series": "U10P",
-   "group": "U10P Grupp 2",
-   "group_id": 22029,
-   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
-   "status": "planerad",
-   "row_seq": 185,
-   "first_seen": "2026-11-03T12:09:58Z"
-  },
-  {
    "id": "s22070-p2-g10-jarfalla-hc-vit-spanga-is-ik-bla",
    "age": "U9",
    "girls": false,
@@ -7231,6 +7189,96 @@
    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22070",
    "status": "planerad",
    "row_seq": 185,
+   "first_seen": "2026-11-03T12:09:58Z"
+  },
+  {
+   "id": "s22029-p2-g6-ifk-taby-hc-bla-jarfalla-hc-svart",
+   "age": "U10",
+   "girls": false,
+   "teams": [
+    "U10:Järfälla HC svart"
+   ],
+   "home": "IFK Täby HC blå",
+   "away": "Järfälla HC svart",
+   "date": "2027-01-24",
+   "start": "08:00",
+   "time_from_row_above": true,
+   "time_placeholder": false,
+   "venue": "Kallhälls Ishall",
+   "host": "Järfälla HC",
+   "block": "22029-p2-g6",
+   "block_kind": "sammandrag",
+   "block_times": [
+    "08:00",
+    "08:30",
+    "09:00"
+   ],
+   "series": "U10P",
+   "group": "U10P Grupp 2",
+   "group_id": 22029,
+   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
+   "status": "planerad",
+   "row_seq": 206,
+   "first_seen": "2026-11-03T12:09:58Z"
+  },
+  {
+   "id": "s22029-p2-g6-jarfalla-hc-svart-sundbybergs-ik-vit",
+   "age": "U10",
+   "girls": false,
+   "teams": [
+    "U10:Järfälla HC svart"
+   ],
+   "home": "Järfälla HC svart",
+   "away": "Sundbybergs IK vit",
+   "date": "2027-01-24",
+   "start": "08:30",
+   "time_from_row_above": true,
+   "time_placeholder": false,
+   "venue": "Kallhälls Ishall",
+   "host": "Järfälla HC",
+   "block": "22029-p2-g6",
+   "block_kind": "sammandrag",
+   "block_times": [
+    "08:00",
+    "08:30",
+    "09:00"
+   ],
+   "series": "U10P",
+   "group": "U10P Grupp 2",
+   "group_id": 22029,
+   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
+   "status": "planerad",
+   "row_seq": 208,
+   "first_seen": "2026-11-03T12:09:58Z"
+  },
+  {
+   "id": "s22029-p2-g6-jarfalla-hc-svart-vasby-ik-hk-gul",
+   "age": "U10",
+   "girls": false,
+   "teams": [
+    "U10:Järfälla HC svart"
+   ],
+   "home": "Väsby IK HK gul",
+   "away": "Järfälla HC svart",
+   "date": "2027-01-24",
+   "start": "09:00",
+   "time_from_row_above": false,
+   "time_placeholder": false,
+   "venue": "Kallhälls Ishall",
+   "host": "Järfälla HC",
+   "block": "22029-p2-g6",
+   "block_kind": "sammandrag",
+   "block_times": [
+    "08:00",
+    "08:30",
+    "09:00"
+   ],
+   "series": "U10P",
+   "group": "U10P Grupp 2",
+   "group_id": 22029,
+   "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
+   "status": "planerad",
+   "row_seq": 209,
    "first_seen": "2026-11-03T12:09:58Z"
   },
   {
@@ -7766,7 +7814,7 @@
    "time_from_row_above": false,
    "time_placeholder": true,
    "venue": "Järfälla Ishall",
-   "host": "Järfälla HC",
+   "host": null,
    "block": "22029-p2-g11",
    "block_kind": "sammandrag",
    "block_times": [],
@@ -7792,7 +7840,7 @@
    "time_from_row_above": false,
    "time_placeholder": false,
    "venue": "Järfälla Ishall",
-   "host": "Järfälla HC",
+   "host": null,
    "block": "22029-p2-g11",
    "block_kind": "sammandrag",
    "block_times": [],
@@ -7818,7 +7866,7 @@
    "time_from_row_above": false,
    "time_placeholder": false,
    "venue": "Järfälla Ishall",
-   "host": "Järfälla HC",
+   "host": null,
    "block": "22029-p2-g11",
    "block_kind": "sammandrag",
    "block_times": [],
@@ -13201,6 +13249,489 @@
     "group": "U10P Grupp 2",
     "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
     "block": "22029-p2-g20"
+   }
+  },
+  {
+   "match_id": "s22028-p2-g4-jarfalla-hc-vit-spanga-is-ik-vit",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "13:30",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "13:30",
+    "venue": "Kallhälls Ishall",
+    "home": "Järfälla HC vit",
+    "away": "Spånga IS IK vit",
+    "age": "U10",
+    "teams": [
+     "U10:Järfälla HC vit"
+    ],
+    "series": "U10P",
+    "group": "U10P Grupp 1",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22028",
+    "block": "22028-p2-g4"
+   }
+  },
+  {
+   "match_id": "s22028-p2-g4-jarfalla-hc-vit-sollentuna-hc-vit",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "14:00",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "14:00",
+    "venue": "Kallhälls Ishall",
+    "home": "Järfälla HC vit",
+    "away": "Sollentuna HC vit",
+    "age": "U10",
+    "teams": [
+     "U10:Järfälla HC vit"
+    ],
+    "series": "U10P",
+    "group": "U10P Grupp 1",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22028",
+    "block": "22028-p2-g4"
+   }
+  },
+  {
+   "match_id": "s22028-p2-g4-ik-gota-vit-jarfalla-hc-vit",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "14:30",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "14:30",
+    "venue": "Kallhälls Ishall",
+    "home": "Järfälla HC vit",
+    "away": "IK Göta vit",
+    "age": "U10",
+    "teams": [
+     "U10:Järfälla HC vit"
+    ],
+    "series": "U10P",
+    "group": "U10P Grupp 1",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22028",
+    "block": "22028-p2-g4"
+   }
+  },
+  {
+   "match_id": "s22029-p2-g6-ifk-taby-hc-bla-jarfalla-hc-svart",
+   "type": "date",
+   "label": "NYTT DATUM",
+   "old": "2027-01-23",
+   "new": "2027-01-24",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-24",
+    "start": "08:00",
+    "venue": "Kallhälls Ishall",
+    "home": "IFK Täby HC blå",
+    "away": "Järfälla HC svart",
+    "age": "U10",
+    "teams": [
+     "U10:Järfälla HC svart"
+    ],
+    "series": "U10P",
+    "group": "U10P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
+    "block": "22029-p2-g6"
+   }
+  },
+  {
+   "match_id": "s22029-p2-g6-ifk-taby-hc-bla-jarfalla-hc-svart",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "08:00",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-24",
+    "start": "08:00",
+    "venue": "Kallhälls Ishall",
+    "home": "IFK Täby HC blå",
+    "away": "Järfälla HC svart",
+    "age": "U10",
+    "teams": [
+     "U10:Järfälla HC svart"
+    ],
+    "series": "U10P",
+    "group": "U10P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
+    "block": "22029-p2-g6"
+   }
+  },
+  {
+   "match_id": "s22029-p2-g6-jarfalla-hc-svart-sundbybergs-ik-vit",
+   "type": "date",
+   "label": "NYTT DATUM",
+   "old": "2027-01-23",
+   "new": "2027-01-24",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-24",
+    "start": "08:30",
+    "venue": "Kallhälls Ishall",
+    "home": "Järfälla HC svart",
+    "away": "Sundbybergs IK vit",
+    "age": "U10",
+    "teams": [
+     "U10:Järfälla HC svart"
+    ],
+    "series": "U10P",
+    "group": "U10P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
+    "block": "22029-p2-g6"
+   }
+  },
+  {
+   "match_id": "s22029-p2-g6-jarfalla-hc-svart-sundbybergs-ik-vit",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "08:30",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-24",
+    "start": "08:30",
+    "venue": "Kallhälls Ishall",
+    "home": "Järfälla HC svart",
+    "away": "Sundbybergs IK vit",
+    "age": "U10",
+    "teams": [
+     "U10:Järfälla HC svart"
+    ],
+    "series": "U10P",
+    "group": "U10P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
+    "block": "22029-p2-g6"
+   }
+  },
+  {
+   "match_id": "s22029-p2-g6-jarfalla-hc-svart-vasby-ik-hk-gul",
+   "type": "date",
+   "label": "NYTT DATUM",
+   "old": "2027-01-23",
+   "new": "2027-01-24",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-24",
+    "start": "09:00",
+    "venue": "Kallhälls Ishall",
+    "home": "Väsby IK HK gul",
+    "away": "Järfälla HC svart",
+    "age": "U10",
+    "teams": [
+     "U10:Järfälla HC svart"
+    ],
+    "series": "U10P",
+    "group": "U10P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
+    "block": "22029-p2-g6"
+   }
+  },
+  {
+   "match_id": "s22029-p2-g6-jarfalla-hc-svart-vasby-ik-hk-gul",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "09:00",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-24",
+    "start": "09:00",
+    "venue": "Kallhälls Ishall",
+    "home": "Väsby IK HK gul",
+    "away": "Järfälla HC svart",
+    "age": "U10",
+    "teams": [
+     "U10:Järfälla HC svart"
+    ],
+    "series": "U10P",
+    "group": "U10P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22029",
+    "block": "22029-p2-g6"
+   }
+  },
+  {
+   "match_id": "s22071-p2-g1-jarfalla-hc-svart-lidingo-vikings-hc-rod",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "15:15",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "15:15",
+    "venue": "Kallhälls Ishall",
+    "home": "Lidingö Vikings HC röd",
+    "away": "Järfälla HC svart",
+    "age": "U9",
+    "teams": [
+     "U9:Järfälla HC svart"
+    ],
+    "series": "U9P",
+    "group": "U9P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+    "block": "22071-p2-g1"
+   }
+  },
+  {
+   "match_id": "s22071-p2-g1-jarfalla-hc-svart-lidingo-vikings-hc-rod",
+   "type": "venue",
+   "label": "NY ISHALL",
+   "old": "Järfälla Ishall",
+   "new": "Kallhälls Ishall",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "15:15",
+    "venue": "Kallhälls Ishall",
+    "home": "Lidingö Vikings HC röd",
+    "away": "Järfälla HC svart",
+    "age": "U9",
+    "teams": [
+     "U9:Järfälla HC svart"
+    ],
+    "series": "U9P",
+    "group": "U9P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+    "block": "22071-p2-g1"
+   }
+  },
+  {
+   "match_id": "s22071-p2-g1-aik-gul-jarfalla-hc-svart",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "15:45",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "15:45",
+    "venue": "Kallhälls Ishall",
+    "home": "Järfälla HC svart",
+    "away": "AIK gul",
+    "age": "U9",
+    "teams": [
+     "U9:Järfälla HC svart"
+    ],
+    "series": "U9P",
+    "group": "U9P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+    "block": "22071-p2-g1"
+   }
+  },
+  {
+   "match_id": "s22071-p2-g1-aik-gul-jarfalla-hc-svart",
+   "type": "venue",
+   "label": "NY ISHALL",
+   "old": "Järfälla Ishall",
+   "new": "Kallhälls Ishall",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "15:45",
+    "venue": "Kallhälls Ishall",
+    "home": "Järfälla HC svart",
+    "away": "AIK gul",
+    "age": "U9",
+    "teams": [
+     "U9:Järfälla HC svart"
+    ],
+    "series": "U9P",
+    "group": "U9P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+    "block": "22071-p2-g1"
+   }
+  },
+  {
+   "match_id": "s22071-p2-g1-ik-gota-rod-jarfalla-hc-svart",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "16:15",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "16:15",
+    "venue": "Kallhälls Ishall",
+    "home": "IK Göta röd",
+    "away": "Järfälla HC svart",
+    "age": "U9",
+    "teams": [
+     "U9:Järfälla HC svart"
+    ],
+    "series": "U9P",
+    "group": "U9P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+    "block": "22071-p2-g1"
+   }
+  },
+  {
+   "match_id": "s22071-p2-g1-ik-gota-rod-jarfalla-hc-svart",
+   "type": "venue",
+   "label": "NY ISHALL",
+   "old": "Järfälla Ishall",
+   "new": "Kallhälls Ishall",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "16:15",
+    "venue": "Kallhälls Ishall",
+    "home": "IK Göta röd",
+    "away": "Järfälla HC svart",
+    "age": "U9",
+    "teams": [
+     "U9:Järfälla HC svart"
+    ],
+    "series": "U9P",
+    "group": "U9P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+    "block": "22071-p2-g1"
+   }
+  },
+  {
+   "match_id": "s22071-p2-g2-jarfalla-hc-gul-vasby-ik-hk-rod",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "15:15",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "15:15",
+    "venue": "Kallhälls Ishall",
+    "home": "Väsby IK HK röd",
+    "away": "Järfälla HC gul",
+    "age": "U9",
+    "teams": [
+     "U9:Järfälla HC gul"
+    ],
+    "series": "U9P",
+    "group": "U9P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+    "block": "22071-p2-g2"
+   }
+  },
+  {
+   "match_id": "s22071-p2-g2-jarfalla-hc-gul-vasby-ik-hk-rod",
+   "type": "venue",
+   "label": "NY ISHALL",
+   "old": "Järfälla Ishall",
+   "new": "Kallhälls Ishall",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "15:15",
+    "venue": "Kallhälls Ishall",
+    "home": "Väsby IK HK röd",
+    "away": "Järfälla HC gul",
+    "age": "U9",
+    "teams": [
+     "U9:Järfälla HC gul"
+    ],
+    "series": "U9P",
+    "group": "U9P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+    "block": "22071-p2-g2"
+   }
+  },
+  {
+   "match_id": "s22071-p2-g2-ifk-osteraker-hockey-gul-jarfalla-hc-gul",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "15:45",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "15:45",
+    "venue": "Kallhälls Ishall",
+    "home": "Järfälla HC gul",
+    "away": "IFK Österåker Hockey gul",
+    "age": "U9",
+    "teams": [
+     "U9:Järfälla HC gul"
+    ],
+    "series": "U9P",
+    "group": "U9P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+    "block": "22071-p2-g2"
+   }
+  },
+  {
+   "match_id": "s22071-p2-g2-ifk-osteraker-hockey-gul-jarfalla-hc-gul",
+   "type": "venue",
+   "label": "NY ISHALL",
+   "old": "Järfälla Ishall",
+   "new": "Kallhälls Ishall",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "15:45",
+    "venue": "Kallhälls Ishall",
+    "home": "Järfälla HC gul",
+    "away": "IFK Österåker Hockey gul",
+    "age": "U9",
+    "teams": [
+     "U9:Järfälla HC gul"
+    ],
+    "series": "U9P",
+    "group": "U9P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+    "block": "22071-p2-g2"
+   }
+  },
+  {
+   "match_id": "s22071-p2-g2-ik-gota-vit-jarfalla-hc-gul",
+   "type": "time",
+   "label": "NY TID",
+   "old": null,
+   "new": "16:15",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "16:15",
+    "venue": "Kallhälls Ishall",
+    "home": "IK Göta vit",
+    "away": "Järfälla HC gul",
+    "age": "U9",
+    "teams": [
+     "U9:Järfälla HC gul"
+    ],
+    "series": "U9P",
+    "group": "U9P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+    "block": "22071-p2-g2"
+   }
+  },
+  {
+   "match_id": "s22071-p2-g2-ik-gota-vit-jarfalla-hc-gul",
+   "type": "venue",
+   "label": "NY ISHALL",
+   "old": "Järfälla Ishall",
+   "new": "Kallhälls Ishall",
+   "detected_at": "2026-12-18T10:40:43Z",
+   "match": {
+    "date": "2027-01-16",
+    "start": "16:15",
+    "venue": "Kallhälls Ishall",
+    "home": "IK Göta vit",
+    "away": "Järfälla HC gul",
+    "age": "U9",
+    "teams": [
+     "U9:Järfälla HC gul"
+    ],
+    "series": "U9P",
+    "group": "U9P Grupp 2",
+    "source_url": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22071",
+    "block": "22071-p2-g2"
    }
   }
  ]
