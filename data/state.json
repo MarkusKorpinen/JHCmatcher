@@ -13594,7 +13594,7 @@
     "U10:Järfälla HC röd",
     "U10:Järfälla HC vit"
    ],
-   "checked_at": "2026-12-28T13:29:06Z"
+   "checked_at": "2026-12-28T23:59:44Z"
   },
   {
    "id": 22030,
@@ -13608,7 +13608,7 @@
    "source_last_update": "2026-12-13 19:01",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-28T13:29:06Z"
+   "checked_at": "2026-12-28T23:59:44Z"
   },
   {
    "id": 22031,
@@ -13622,7 +13622,7 @@
    "source_last_update": "2026-12-21 09:50",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-28T13:29:06Z"
+   "checked_at": "2026-12-28T23:59:44Z"
   },
   {
    "id": 22032,
@@ -13636,7 +13636,7 @@
    "source_last_update": "2026-12-18 07:00",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-28T13:29:06Z"
+   "checked_at": "2026-12-28T23:59:44Z"
   },
   {
    "id": 22029,
@@ -13653,7 +13653,7 @@
     "U10:Järfälla HC gul",
     "U10:Järfälla HC svart"
    ],
-   "checked_at": "2026-12-28T13:29:06Z"
+   "checked_at": "2026-12-28T23:59:44Z"
   },
   {
    "id": 21957,
@@ -13669,7 +13669,7 @@
    "teams": [
     "U10F:Järfälla HC"
    ],
-   "checked_at": "2026-12-28T13:29:06Z"
+   "checked_at": "2026-12-28T23:59:44Z"
   },
   {
    "id": 22070,
@@ -13687,7 +13687,7 @@
     "U9:Järfälla HC röd",
     "U9:Järfälla HC vit"
    ],
-   "checked_at": "2026-12-28T13:29:06Z"
+   "checked_at": "2026-12-28T23:59:44Z"
   },
   {
    "id": 22071,
@@ -13704,7 +13704,7 @@
     "U9:Järfälla HC gul",
     "U9:Järfälla HC svart"
    ],
-   "checked_at": "2026-12-28T13:29:06Z"
+   "checked_at": "2026-12-28T23:59:44Z"
   },
   {
    "id": 22072,
@@ -13718,7 +13718,7 @@
    "source_last_update": "2026-12-13 18:00",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-28T13:29:06Z"
+   "checked_at": "2026-12-28T23:59:44Z"
   },
   {
    "id": 22073,
@@ -13732,7 +13732,7 @@
    "source_last_update": "2026-12-12 15:00",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-28T13:29:06Z"
+   "checked_at": "2026-12-28T23:59:44Z"
   },
   {
    "id": 22074,
@@ -13746,7 +13746,7 @@
    "source_last_update": "2026-12-17 20:28",
    "matches": 0,
    "teams": [],
-   "checked_at": "2026-12-28T13:29:06Z"
+   "checked_at": "2026-12-28T23:59:44Z"
   },
   {
    "id": 22042,
@@ -13763,7 +13763,7 @@
     "U10:Järfälla HC 2@Bålsta Cupen U10",
     "U10:Järfälla HC@Bålsta Cupen U10"
    ],
-   "checked_at": "2026-12-28T13:29:06Z"
+   "checked_at": "2026-12-28T23:59:44Z"
   }
  ],
  "other_sources": [
@@ -13845,7 +13845,7 @@
    "reason": "åldersgrupp U9/U10 framgår inte av namnet"
   },
   {
-   "id": 22465,
+   "id": 22470,
    "name": "Gurkapucken U14",
    "kind": "cup",
    "found_via": "https://stats.swehockey.se/District/Stockholm/JarfallaHC/ScheduleAndResults/Schedule/21041",
@@ -13902,13 +13902,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-28T15:31:54Z",
-   "ok": true,
-   "changes": 0,
-   "requests": 14,
-   "warnings": []
-  },
   {
    "at": "2026-11-29T05:27:52Z",
    "ok": true,
@@ -14321,10 +14314,17 @@
    "changes": 3,
    "requests": 14,
    "warnings": []
+  },
+  {
+   "at": "2026-12-28T23:59:44Z",
+   "ok": true,
+   "changes": 0,
+   "requests": 14,
+   "warnings": []
   }
  ],
- "last_success": "2026-12-28T13:29:06Z",
+ "last_success": "2026-12-28T23:59:44Z",
  "baseline_created": "2026-11-03T12:09:58Z",
- "last_attempt": "2026-12-28T13:29:06Z",
+ "last_attempt": "2026-12-28T23:59:44Z",
  "last_attempt_ok": true
 }
